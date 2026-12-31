@@ -1,0 +1,203 @@
+/* SPDX-License-Identifier: MPL-2.0 */
+@import './settings-nav.css';
+@import './guide.css';
+
+[data-manor] {
+  --manor-paper: #fff9f1;
+  --manor-ink: #382132;
+  --manor-muted: #73555b;
+  --manor-gold: #996027;
+  --manor-wine: #921636;
+  --manor-accent: #8d1737;
+  --manor-blush: #f9c5ce;
+  --manor-line: color-mix(in srgb, var(--manor-gold) 35%, transparent);
+  --manor-serif: 'Noto Serif CJK SC','Source Han Serif SC','Songti SC','SimSun',serif;
+  --luna-silver: var(--manor-ink);
+  --luna-silver-muted: var(--manor-muted);
+  --luna-glass-elevated: var(--manor-paper);
+  --luna-border: var(--manor-line);
+  --luna-border-strong: var(--manor-gold);
+  --luna-glass-soft: color-mix(in srgb,var(--manor-paper) 44%,transparent);
+  --luna-ruby: var(--manor-accent);
+  --luna-ruby-soft: #b6486d16;
+  color: var(--manor-ink);
+  color-scheme: light;
+}
+[data-manor=night] {
+  --manor-paper: #121b32;
+  --manor-ink: #fff5e7;
+  --manor-muted: #cec7ce;
+  --manor-gold: #e7c48d;
+  --manor-wine: #931e42;
+  --manor-accent: #ffb9c5;
+  --manor-blush: #293965;
+  --luna-ruby-soft: #ec8caa26;
+  color-scheme: dark;
+}
+[data-manor] :is(button,select,input[type=checkbox]) { cursor: pointer; }
+[data-manor] :focus-visible { outline: 2px solid var(--manor-gold); outline-offset: 1px; }
+[data-manor] :disabled { cursor: default; }
+[data-manor] .luna-motion, [data-manor] .luna-pet-stage { opacity: var(--manor-pet); }
+[data-manor] .luna-hover-dock { --level: var(--manor-menu); }
+[data-manor] .luna-bubble { --level: var(--manor-bubble); position: relative; }
+[data-manor] .luna-bubble.is-invitation { --level: var(--manor-invite); }
+[data-manor] .luna-chat-panel { --level: var(--manor-chat); }
+[data-manor] .luna-status-card { --level: var(--manor-status); }
+[data-manor].luna-settings-modal { --level: var(--manor-settings); }
+[data-manor] :is(.luna-glass-panel,.luna-bubble,.luna-hover-dock) {
+  background: linear-gradient(128deg, color-mix(in srgb,var(--manor-blush) 16%,transparent),transparent 45%),
+    color-mix(in srgb, var(--manor-paper) calc(var(--level) * 100%), transparent);
+  backdrop-filter: blur(var(--manor-blur));
+  border: 1px solid color-mix(in srgb,var(--manor-gold) 75%,transparent);
+  box-shadow: inset 0 0 0 3px #fff1, inset 0 0 0 4px var(--manor-line), 0 3px 10px #250b2738;
+  border-radius: 15px;
+}
+[data-brighten=true] :is(.luna-glass-panel,.luna-bubble,.luna-hover-dock):hover {
+  background-color: var(--manor-paper);
+}
+[data-manor] :is(.luna-dock-btn,.luna-icon-btn,.luna-tool-btn,.luna-tab-btn,.luna-secondary-btn,.luna-mini-link-btn,.luna-chip-btn,.luna-pill-option,.luna-input,.luna-choice-title,.luna-panel-title,.luna-empty-title,.luna-bubble-tag,.luna-platform-name,.luna-label,.luna-textarea,.luna-switch-row,.luna-model-row,.luna-status-metric,.luna-status-row,.luna-event-item,.luna-chat-panel .md-body) { color: var(--manor-ink); }
+[data-manor] :is(.luna-dock-btn,.luna-icon-btn,.luna-tool-btn,.luna-secondary-btn,.luna-mini-link-btn,.luna-chip-btn,.luna-pill-option):is(:hover,.is-active):not(:disabled) {
+  color: var(--manor-accent); background: var(--luna-ruby-soft);
+}
+[data-manor] :is(.luna-panel-title,.luna-bubble-tag,.luna-accent-icon,.luna-ent-scene label svg,.luna-empty-icon,.luna-focus-time,.luna-remark-tabs button[aria-selected=true]) { color: var(--manor-accent); }
+[data-manor] :is(.luna-panel-title,.luna-bubble-tag,.luna-empty-title,.luna-label,.company-modes,.company-row>span) {
+  font-family: var(--manor-serif); font-weight: bold;
+}
+[data-manor] .luna-panel-title { font-size: 18px; }
+[data-manor] .luna-label { font-size: 15px; }
+[data-manor] .luna-hint { line-height: 1.65; font-size: 12.5px; color: var(--manor-muted); }
+[data-manor] .luna-panel-header { border-bottom: 1px solid var(--manor-line); padding: 14px 17px; }
+[data-manor] :is(.luna-input,.luna-input-shell,.luna-secondary-btn,.luna-chip-btn,.luna-subcard,.luna-switch-row,.luna-choice-card,.luna-status-card-box,.luna-platform-card,.luna-pill-option,.luna-textarea.bordered,.is-luna .luna-msg-bubble) {
+  border-color: var(--manor-line); background-color: color-mix(in srgb,var(--manor-paper) 28%,transparent);
+}
+[data-manor] :is(.luna-input,.luna-textarea)::placeholder { color: var(--manor-muted); opacity: .8; }
+[data-manor] .luna-input option { color: var(--manor-ink); background: var(--manor-paper); }
+[data-manor] :is(.luna-primary-btn,.luna-send-btn,.is-user .luna-msg-bubble,.luna-choice-card.is-active,.manor-themes button[aria-pressed=true],.luna-invitation-actions button:first-child) {
+  background: linear-gradient(145deg,#ad2148,#740d2c); color: #fff8ed;
+  border: 1px solid #ae824b; box-shadow: inset 0 0 0 2px #8f1838,inset 0 0 0 3px #f7d595aa;
+}
+[data-manor] .luna-choice-card.is-active * { color: #fff6e9; }
+[data-manor] .luna-msg-bubble { font-size: var(--manor-font); }
+[data-manor] .luna-bubble-tag { font-size: 14px; }
+[data-manor] .luna-bubble-body { font-size: 14px; }
+[data-manor] .luna-bubble.is-invitation { padding: 13px 16px; min-width: min(260px,100%); }
+[data-manor] .luna-invitation-actions { display: flex; gap: 6px; margin-top: 9px; }
+[data-manor] .luna-invitation-actions button {
+  color: var(--manor-ink); background: var(--manor-paper); border: 1px solid var(--manor-gold);
+  border-radius: 8px; padding: 7px 9px; font-weight: bold; font-family: var(--manor-serif);
+}
+[data-manor] :is(.luna-panel-subtitle,.luna-platform-detail,.luna-quiet-text,.luna-status-label,.luna-empty-desc,.luna-choice-desc,.luna-event-time) { color: var(--manor-muted); }
+[data-manor] .luna-modal-footer { border-top: 1px solid var(--manor-line); padding: 11px 18px; background: transparent; }
+[data-manor] :is(.luna-primary-btn,.luna-secondary-btn) { min-height: 34px; padding-inline: 21px; }
+[data-manor] .luna-switch-row input[type=checkbox], [data-manor] input[type=range] { accent-color: var(--manor-wine); }
+[data-manor=day] :is(.luna-chatter-invalid,.luna-health-result.is-fail) { color: #8f0e36; }
+[data-manor=day] .luna-health-result.is-ok { color: #175937; }
+[data-manor=night] :is(.company-panel summary,.company-reset,.company-panel button:hover:not([aria-pressed=true])) { color: var(--manor-gold); }
+[data-manor] .company-panel .company-count { font: 600 15px/1.6 'Segoe UI',sans-serif; }
+[data-manor] .company-panel .company-modes button { font-family: var(--manor-serif); }
+
+[data-manor].luna-settings-modal {
+  width: min(920px, 100%); height: min(668px,100%);
+  display: grid; grid-template-columns: 21.5% minmax(0,1fr); grid-template-rows: 48px minmax(0,1fr) auto;
+}
+[data-manor].luna-settings-modal > .luna-panel-header {
+  grid-column: 1/-1; padding: 6px 14px 6px 22px; gap: 12px; background: transparent;
+}
+.manor-title { display: flex; align-items: center; gap: 10px; color: var(--manor-accent); font: bold 23px var(--manor-serif); letter-spacing: .09em; }
+.manor-title span,.manor-title i { font: 26px Georgia; color: var(--manor-gold); }
+.manor-title i { font-size: 17px; }
+.manor-switch {
+  display: inline-flex; gap: 7px; align-items: center; margin-left: auto; border: none;
+  border-right: 1px solid var(--manor-line); background: transparent; color: var(--manor-ink);
+  padding: 3px 16px 3px 5px; font: bold 14px var(--manor-serif);
+}
+.manor-switch svg { color: var(--manor-gold); }
+[data-manor].luna-settings-modal .luna-tabs {
+  grid-row: 2/4; display: flex; flex-flow: column nowrap; align-items: stretch;
+  overflow: auto; padding: 16px 0 4px; gap: 3px;
+  border: none; border-right: 1px solid var(--manor-line);
+  background: linear-gradient(color-mix(in srgb,var(--manor-blush) 35%, transparent), transparent);
+}
+[data-manor].luna-settings-modal .luna-tab-btn {
+  color: var(--manor-ink); margin: 0 9px; padding: 8px 8px 8px 12%; flex: none;
+  border: 1px solid transparent; border-radius: 9px; gap: 11px;
+  font: bold 16px/1.4 var(--manor-serif);
+}
+[data-manor].luna-settings-modal .luna-tab-btn svg { color: var(--manor-gold); stroke-width: 1.55; }
+[data-manor].luna-settings-modal .luna-tab-btn:hover { background: var(--luna-ruby-soft); }
+[data-manor].luna-settings-modal .luna-tab-btn.is-active {
+  color: #fff9eb; border-color: #bb945d; background: linear-gradient(110deg,#820c2a,#ac1d43 55%,#690c26);
+  box-shadow: inset 0 0 0 2px #94173b, inset 0 0 0 3px #f9d599ba;
+}
+[data-manor].luna-settings-modal .luna-tab-btn.is-active svg { color: #ffdda3; }
+[data-manor].luna-settings-modal .luna-settings-body { min-height: 0; overflow-y: auto; padding: 0 20px 24px; }
+.manor-banner {
+  position: relative; isolation: isolate; height: clamp(100px,22vh,174px);
+  overflow: hidden; margin: 0 -20px 12px; display: flex; flex-direction: column;
+  justify-content: center; padding-left: 5%; gap: 10px;
+  background: linear-gradient(145deg,color-mix(in srgb,var(--manor-blush) 38%,transparent), transparent 65%);
+  border-bottom: 1px solid var(--manor-line);
+}
+.manor-portrait { z-index: -1; }
+.manor-banner h2 { margin: 0; font: bold clamp(23px, 3.1vw, 36px) var(--manor-serif); color:var(--manor-accent); letter-spacing:.06em; }
+.manor-banner span { font: 15px/1.45 var(--manor-serif); width: 51%; overflow-wrap: anywhere; }
+.manor-banner::after { content: '────── ✿ ──────'; font-size: 11px; color: var(--manor-gold); }
+.manor-themes { display:grid; grid-template-columns:repeat(4,1fr); gap:6px; }
+.manor-themes button { display:flex; justify-content:center; align-items:center; gap:6px; color:var(--manor-ink); padding:9px 2px; border-radius:8px; background:var(--manor-paper); border:1px solid var(--manor-line); font: bold 15px var(--manor-serif); }
+.manor-range { display:grid; align-items:center; grid-template-columns:130px 1fr 60px; gap:10px; padding-block:3px; font-size:14px; }
+.manor-range output { text-align:right; font-variant-numeric:tabular-nums; }
+@media (max-width: 800px) {
+  [data-manor].luna-settings-modal .luna-tab-btn { font-size:14px; gap:5px; padding-inline:6px; }
+  .manor-banner { height: 125px; }
+  .manor-banner span { font-size:13px; max-width:40%; }
+}
+@media (max-width: 660px) {
+  [data-manor].luna-settings-modal { display: flex; }
+  [data-manor].luna-settings-modal .luna-tabs { flex-flow: row wrap; gap: 0; padding: 3px; justify-content:center; flex-shrink:0; }
+  [data-manor].luna-settings-modal .luna-tab-btn { font-size:12px; margin:0; padding:4px; }
+  .manor-estate,.manor-banner::after,.manor-themes svg { display:none; }
+  .manor-banner { height: 94px; }
+  .manor-range { grid-template-columns:100px minmax(0,1fr) 50px; font-size:12px; }
+  .manor-range input { min-width:0; }
+  .manor-themes { grid-template-columns:1fr 1fr; }
+}
+
+[data-manor] .company-row button[role=switch] i { background: #fff7e4; }
+[data-manor] .luna-bubble.is-invitation .luna-invitation-actions { padding-right: 21px; flex-wrap: wrap; }
+[data-manor] .luna-bubble.is-invitation::after { z-index: -1; }
+[data-manor] .company-panel summary { color: var(--manor-accent); }
+[data-manor] .luna-chat-panel .luna-panel-title-group { gap: 14px; }
+[data-manor=night] .company-range { background: #444050; }
+[data-manor=night] .company-range i { background:#bf355f; }
+[data-manor] .luna-settings-modal .company-count { width: 3.3em; }
+[data-manor] .luna-settings-modal .manor-title span { position: relative; font-size: 29px; }
+[data-manor] .luna-settings-modal .manor-title span::after {
+  content: '✿'; position: absolute; left: 12px; top: 10px; font-size: 12px;
+}
+[data-manor] .manor-title { gap: 14px; }
+[data-manor] .luna-panel-title-group { min-width: 0; }
+[data-manor] .luna-panel-subtitle { overflow-wrap:anywhere; }
+[data-manor] .luna-status-body { flex: 1; }
+[data-manor] .luna-status-card { position:relative; isolation:isolate; }
+[data-manor] .luna-status-card::after {
+  content:''; position:absolute; inset:auto 0 0 0; height: 115px;
+  opacity:.28; background:var(--estate-art) center / cover no-repeat;
+  z-index:-1; mask-image:linear-gradient(transparent,black);
+}
+[data-manor=night] .luna-status-card::after { opacity:.55; }
+.luna-online-options { display: grid; gap: 12px; }
+.luna-online-options select.luna-input { width: auto; padding: 5px 9px; }
+.luna-api-budget { font-size: 13px; font-variant-numeric: tabular-nums; }
+.luna-api-budget > .luna-label { display: flex; align-items: center; justify-content: space-between; }
+.luna-api-budget .luna-remark-numbers {
+  display: grid; gap: 12px;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--budget-width, 166px)), 1fr));
+}
+.luna-budget-prices { --budget-width: 228px; }
+.luna-api-budget .luna-remark-number {
+  display: grid; grid-template-columns: auto 1fr; min-width: 0;
+}
+.luna-api-budget .luna-remark-number span { color: var(--manor-muted); font-size: 12px; }
+.luna-api-budget .luna-remark-number .luna-input { grid-area: 2 / 1 / 3 / -1; width: 100%; min-width: 0; }
+.luna-api-budget [role=status] { color: var(--manor-wine); }
+.luna-budget-room { display: flex; gap: 12px; flex-wrap: wrap; color: var(--manor-accent); }

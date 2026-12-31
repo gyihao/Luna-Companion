@@ -1,0 +1,53 @@
+/* SPDX-License-Identifier: MPL-2.0 */
+/* The seven main sections stay put as the individual pages scroll. */
+[data-manor].luna-settings-modal .manor-groups .luna-tab-btn {
+  margin: 0 7px; padding: 11px 6px 11px 11px; gap: 7px; font-size: 15px;
+}
+[data-manor].luna-settings-modal .manor-groups .luna-tab-btn svg { flex: none; }
+[data-manor].luna-settings-modal .manor-groups { gap: 7px; padding-top: 20px; }
+[data-manor].luna-settings-modal .luna-settings-body:has(.manor-subnav) {
+  scroll-padding-top: 52px;
+}
+.manor-subnav {
+  display: flex; align-items: stretch; gap: 4px; flex-wrap: wrap;
+  position: sticky; top: 0; z-index: 2; margin: -12px -20px 16px; padding: 0 15px;
+  border-bottom: 1px solid var(--manor-line);
+  background: color-mix(in srgb,var(--manor-paper) 93%, transparent); backdrop-filter: blur(12px);
+}
+.manor-subnav button {
+  display: inline-flex; justify-content: center; gap: 6px; align-items: center;
+  border: none; background: none; color: var(--manor-muted);
+  padding: 12px 13px; font: bold 15px/1.25 var(--manor-serif);
+}
+.manor-subnav svg { color: var(--manor-gold); stroke-width: 1.6; }
+.manor-subnav button:is([aria-pressed=true],:hover) {
+  color: var(--manor-accent); background: var(--luna-ruby-soft);
+}
+.manor-subnav button[aria-pressed=true] { box-shadow: inset 0 -2px var(--manor-accent); }
+.manor-links {
+  display: flex; align-items: center; gap: 6px 14px; flex-wrap: wrap;
+  color: var(--manor-muted); font-size: 13px; margin: 0 0 12px;
+}
+[data-manor] .manor-links .luna-mini-link-btn { color: var(--manor-accent); padding: 3px; }
+[data-manor] .manor-links .luna-mini-link-btn:hover { text-decoration: underline; }
+.manor-shortcuts { margin: 0 auto 0 0; }
+[data-manor] button.luna-chatter-invalid {
+  border: none; background: transparent; text-decoration: underline; margin-right: auto;
+}
+@media (max-width: 895px) {
+  [data-manor].luna-settings-modal .manor-groups .luna-tab-btn {
+    font-size: 14px; gap: 5px; margin-inline: 4px; padding: 10px 5px;
+  }
+  .manor-subnav button { font-size: 14px; padding-inline: 8px; }
+}
+@media (max-width: 720px) {
+  .manor-subnav button svg { display: none; }
+  .manor-subnav { gap: 0; padding-inline: 8px; }
+  .manor-subnav button { padding: 9px 6px; font-size: 13px; }
+}
+@media (max-width: 660px) {
+  [data-manor].luna-settings-modal .manor-groups { padding: 3px; gap: 0; }
+  [data-manor].luna-settings-modal .manor-groups .luna-tab-btn { font-size: 12px; margin: 0; padding: 4px; }
+  .manor-subnav { position: static; }
+  .manor-shortcuts { display: none; }
+}

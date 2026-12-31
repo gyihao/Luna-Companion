@@ -1,0 +1,28 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${PLUGIN_ROOT}/hook.mjs\" PostToolUse",
+            "async": true,
+            "timeout": 500
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${PLUGIN_ROOT}/hook.mjs\" Stop",
+            "async": true,
+            "timeout": 500
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>小芽机器人</title>
+  <defs>
+    <linearGradient id="enamel" x2=".18" y2="1">
+      <stop stop-color="#fffef8"/>
+      <stop offset=".6" stop-color="#fff7dc"/>
+      <stop offset="1" stop-color="#e4c49e"/>
+    </linearGradient>
+    <linearGradient id="mint" x2=".25" y2="1">
+      <stop stop-color="#acffda"/>
+      <stop offset="1" stop-color="#28b4a7"/>
+    </linearGradient>
+    <linearGradient id="visor" x2=".25" y2="1">
+      <stop stop-color="#3e6e84"/>
+      <stop offset=".65" stop-color="#1c3954"/>
+      <stop offset="1" stop-color="#142844"/>
+    </linearGradient>
+  </defs>
+  <g stroke="#18354e" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M126 80 Q128 51 153 31" stroke-width="13" fill="none"/>
+    <path d="M128 59 Q74 75 66 16 Q117 8 128 59Z" fill="url(#mint)"/>
+    <circle cx="159" cy="30" r="22" fill="#ffb450"/>
+    <rect x="6" y="118" width="244" height="79" rx="23" fill="url(#mint)"/>
+    <rect x="24" y="66" width="208" height="172" rx="67" fill="url(#enamel)"/>
+    <rect x="46" y="94" width="164" height="117" rx="48" fill="url(#visor)"/>
+    <path d="M89 138 V162 M167 138 V162" stroke-width="21" stroke="#85ffe1"/>
+    <path d="M114 173 Q128 191 142 173" fill="none" stroke="#85ffe1" stroke-width="8"/>
+  </g>
+</svg>

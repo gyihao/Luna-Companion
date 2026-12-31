@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.local-build/
+.env
+.env.*
+*.log
+*.luna
+*.sqlite*
+*.db
+*.pem
+*.key
+*.zip
+Thumbs.db
+.DS_Store

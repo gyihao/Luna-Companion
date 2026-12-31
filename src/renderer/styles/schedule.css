@@ -1,0 +1,76 @@
+/* SPDX-License-Identifier: MPL-2.0 */
+.luna-agenda {
+  flex: none;
+  min-width: 0;
+  font-size: 12px;
+  color: var(--luna-silver);
+}
+
+.agenda-summary {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  text-align: left;
+  padding: 10px;
+  gap: 9px;
+  color: var(--luna-silver);
+  background: linear-gradient(110deg, var(--luna-ruby-soft), var(--luna-glass-soft));
+  border: 1px solid var(--luna-border);
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.agenda-summary:hover,
+.luna-agenda .agenda-primary,
+.agenda-entry[data-state="due"] {
+  border-color: var(--luna-border-strong);
+}
+
+.agenda-summary span { flex: 1; }
+.agenda-summary small {
+  display: block;
+  margin-top: 4px;
+  font-size: 11.5px;
+  color: var(--luna-silver-muted);
+}
+.agenda-summary svg,
+.agenda-summary b,
+.agenda-entry[data-state="due"] .agenda-caption,
+.agenda-alert {
+  color: #ffb3c9;
+}
+
+.agenda-bar, .agenda-actions, .agenda-caption {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+.agenda-bar, .agenda-caption { justify-content: space-between; }
+.agenda-actions { justify-content: flex-end; }
+.agenda-actions .agenda-edit { margin-left: auto; }
+.luna-agenda .agenda-actions button { min-height: 26px; padding-inline: 6px; }
+.luna-agenda .agenda-primary { background: var(--luna-ruby-soft); }
+.luna-agenda button:disabled { opacity: .55; cursor: default; }
+.agenda-alert { margin-top: 10px; line-height: 1.6; }
+.agenda-group h4 {
+  font-size: 12px;
+  color: var(--luna-silver-muted);
+  margin: 14px 0 6px;
+}
+.agenda-entry {
+  display: grid;
+  gap: 7px;
+  margin-bottom: 7px;
+  background: var(--luna-glass-soft);
+  border: 1px solid var(--luna-border);
+  border-radius: 12px;
+  padding: 10px;
+}
+.agenda-caption { font-size: 11.5px; color: var(--luna-silver-muted); }
+.agenda-entry strong { user-select: text; overflow-wrap: anywhere; line-height: 1.5; }
+.agenda-entry[data-state="done"] strong { color: var(--luna-silver-muted); text-decoration: line-through; }
+.agenda-form { margin-top: 15px; display: grid; gap: 14px; }
+.agenda-when { display: grid; grid-template-columns: 1.28fr 1fr; gap: 8px; }
+.agenda-form .luna-field { min-width: 0; }
+.agenda-form .luna-input { min-width: 0; padding-inline: 7px; color-scheme: dark; }

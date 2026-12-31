@@ -1,0 +1,140 @@
+/* SPDX-License-Identifier: MPL-2.0 */
+.luna-remark-tabs {
+  flex: none;
+  display: flex;
+  gap: 18px;
+  padding: 0 16px;
+  border-bottom: 1px solid var(--luna-border);
+}
+
+.luna-remark-tabs button {
+  padding: 9px 3px 8px;
+  color: var(--manor-muted);
+  font: inherit;
+  font-size: 13px;
+  background: none;
+  cursor: pointer;
+  border: 0;
+  border-bottom: 2px solid transparent;
+}
+
+.luna-remark-tabs button[aria-pressed=true] {
+  color: var(--manor-accent);
+  font-weight: 650;
+  border-color: currentColor;
+}
+
+.luna-remark-tabs .luna-private-mode { margin-left: auto; }
+.luna-remark-tabs button:disabled { opacity: .52; cursor: default; }
+.luna-chat-notice,
+.luna-skip-memory {
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--manor-ink, var(--luna-silver));
+}
+.luna-chat-notice {
+  display: grid;
+  gap: 5px;
+  padding: 10px 16px;
+  background: var(--luna-ruby-soft);
+  border-bottom: 1px solid var(--luna-border);
+}
+.luna-chat-notice label,
+.luna-skip-memory { display: flex; gap: 6px; align-items: center; }
+.luna-skip-memory { margin: 0 0 7px 2px; }
+.luna-skip-memory span { margin-left: auto; color: var(--manor-muted, var(--luna-silver-muted)); }
+.luna-chat-notice input,
+.luna-skip-memory input { accent-color: var(--manor-wine, #b15c78); }
+.luna-memory-notebook .luna-status-row { gap: 12px; }
+.luna-memory-notebook .luna-mini-link-btn { flex: none; }
+.luna-memory-list { max-height: 310px; overflow-y: auto; }
+.luna-memory-list article {
+  padding: 10px 4px;
+  border-top: 1px solid var(--manor-line);
+  display: grid;
+  gap: 5px;
+}
+.luna-memory-list p {
+  color: var(--manor-ink);
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+  user-select: text;
+}
+.luna-memory-add {
+  display: grid;
+  align-items: center;
+  grid-template-columns: 90px minmax(0, 1fr) auto;
+  gap: 10px;
+}
+.luna-memory-notebook .luna-input { min-width: 0; width: 100%; }
+
+.luna-remark-list {
+  min-height: 0;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.luna-remark-summary,
+.luna-remark-meta,
+.luna-remark-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 9px;
+  color: var(--manor-muted);
+  font-size: 12px;
+}
+
+.luna-remark-summary { padding: 5px 12px 5px 16px; }
+.luna-remark-scroll { overflow-y: auto; padding: 0 16px; flex: 1; }
+.luna-remark-scroll article { padding: 9px 0; border-top: 1px solid var(--luna-border); }
+.luna-remark-scroll p { margin: 5px 0; line-height: 1.65; overflow-wrap: anywhere; user-select: text; }
+.luna-remark-scroll article p { font-size: 13px; color: var(--manor-ink); }
+.luna-remark-meta > span { color: var(--manor-accent); }
+.luna-remark-meta button { display: inline-flex; align-items: center; gap: 4px; margin-left: auto; }
+.luna-remark-foot { border-top: 1px solid var(--luna-border); padding: 12px 16px; }
+
+.luna-remark-settings .luna-subcard { display: grid; gap: 10px; }
+.luna-remark-settings label { display: flex; align-items: center; gap: 7px; font-size: 13px; }
+.luna-remark-settings input[type=checkbox] { accent-color: var(--manor-wine); }
+.luna-remark-numbers { display: flex; gap: 12px 22px; flex-wrap: wrap; }
+.luna-field > .luna-remark-number {
+  display: flex; align-items: center; gap: 10px; font-size: 13px; padding-inline: 12px;
+}
+.luna-field > .luna-remark-number span { color: var(--manor-muted); }
+.luna-remark-number .luna-input { width: 84px; padding: 6px 8px; }
+.luna-remark-number input[aria-invalid=true] { border-color: var(--manor-wine); }
+
+.luna-remark-storage { display: grid; gap: 9px; }
+.luna-storage-cards {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 275px), 1fr));
+}
+.luna-storage-cards .luna-subcard { align-content: start; }
+.luna-storage-cards .luna-label input { margin-left: auto; width: 16px; height: 16px; }
+.luna-storage-cards .luna-label svg { color: var(--manor-accent); }
+.luna-storage-cards label:has(input:disabled) { color: var(--manor-muted); }
+.luna-storage-retention { display: flex; gap: 8px; justify-content: space-between; flex-wrap: wrap; }
+.luna-storage-retention .luna-input { width: 69px; padding: 5px 6px; }
+.luna-remark-settings + .luna-remark-settings { margin-top: 14px; }
+.luna-model-routes { border-block: 1px solid var(--manor-line); padding: 9px 0; }
+.luna-memory-policy summary, .luna-model-routes summary, .luna-api-budget summary {
+  cursor: pointer; color: var(--manor-accent); font-size: 13px; font-weight: 600;
+}
+.luna-memory-policy .luna-hint { overflow-wrap: anywhere; }
+.memory-guide { border-block: 1px solid var(--manor-line); padding-block: 8px; }
+.memory-guide p { font-size: 13px; line-height: 1.65; color: var(--manor-muted); margin: 5px 0 0; }
+.memory-guide strong { color: var(--manor-ink); margin-right: 6px; }
+.luna-memory-policy .memory-reason { display: block; margin: 0; }
+.luna-memory-policy .luna-mini-link-btn {
+  padding: 0 3px; color: var(--manor-accent); text-decoration: underline; text-underline-offset: 3px;
+}
+.luna-memory-policy .luna-remark-numbers { gap: 10px 14px; }
+.luna-memory-policy .luna-remark-number .luna-input { width: 84px; }
+.luna-remark-settings select[aria-label="AI 用量"] { width: min(210px, 70%); }
+.luna-engines .luna-remark-number { display: flex; align-items: center; gap: 7px; font-size: 13px; }
+.luna-engine-profile .luna-remark-numbers { align-items: center; }

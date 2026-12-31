@@ -1,0 +1,13 @@
+/* SPDX-License-Identifier: MPL-2.0 */
+.life-settings {padding: 4px 10px 20px; line-height: 1.7}
+.life-settings h3 {font-size: 1.08em; margin: 16px 0 8px; color: inherit}
+.life-settings fieldset {margin: 0; border: none; padding: 0; min-width: 0}
+.life-settings label {display: flex; gap: 8px; align-items: center; margin: 9px 0}
+.life-settings p {margin: 8px 0 14px; font-size: .94em; opacity: .87}
+.life-settings fieldset > div {display:flex; flex-wrap: wrap; gap: 9px; margin: 12px 0}
+.life-settings button,.life-settings input[type=password] {font: inherit; color: inherit; border: 1px solid currentColor; background: transparent; padding: 5px 13px; border-radius: 7px}
+.life-settings button:not(:disabled) {cursor:pointer}
+.life-settings button[aria-pressed=true],.life-settings button:hover:not(:disabled) {background: #892344; color: #fff4ea}
+.life-settings input[type=password] {display:block; width:min(320px,100%);margin-bottom:10px}
+.life-settings :disabled:not(fieldset) {opacity:.5}
+.life-settings [role=status] {font-weight: 600}

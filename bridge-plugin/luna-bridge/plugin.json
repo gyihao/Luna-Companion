@@ -1,0 +1,6 @@
+{
+  "name": "luna-bridge-example",
+  "displayName": "樱小路露娜状态桥接 · 示例",
+  "version": "0.3.1",
+  "description": "只读同步 Antigravity 工作状态、子会话关系和简化的工具结果，供露娜与朝日配合工作。"
+}

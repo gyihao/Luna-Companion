@@ -1,0 +1,28 @@
+/* SPDX-License-Identifier: MPL-2.0 */
+.luna-settings-modal .luna-tabs { flex-wrap: wrap; gap: 2px; }
+.luna-settings-modal .luna-tab-btn { padding-inline: 10px; white-space: nowrap; }
+.luna-entertainment .luna-input { min-width: 0; }
+.luna-ent-rates, .luna-ent-game {
+  display: grid;
+  grid-template-columns: 115px repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  align-items: center;
+  font-size: 12px;
+}
+.luna-ent-rates > span { color: var(--luna-silver-muted); }
+.luna-ent-scene { display: contents; }
+.luna-ent-scene label, .luna-entertainment .luna-mini-link-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+}
+.luna-ent-scene label input { margin: 0; accent-color: var(--luna-ruby); }
+.luna-ent-scene label svg { color: #ebbbcb; }
+.luna-ent-rates .luna-input { padding-inline: 7px; }
+.luna-ent-game { grid-template-columns: 1.2fr 1fr auto; }
+@media (max-width: 490px) {
+  .luna-settings-modal .luna-tab-btn { padding-inline: 6px; }
+  .luna-settings-modal .luna-tab-btn svg, .luna-ent-scene label svg { display: none; }
+  .luna-ent-rates { grid-template-columns: 78px repeat(2, minmax(0, 1fr)); gap: 5px; }
+}

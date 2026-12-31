@@ -1,0 +1,82 @@
+/* SPDX-License-Identifier: MPL-2.0 */
+/* A small landscape shared by settings and the journal. */
+[data-manor] {
+  --sprout-sky: linear-gradient(165deg, #91d4da, #d2f3e9 50%, #ffe5b5);
+  --sprout-hills: radial-gradient(ellipse 92% 58% at 95% 120%, #489e9d 99%, transparent 100%),
+    radial-gradient(ellipse 94% 65% at 8% 117%, #83c5ae 99%, transparent 100%);
+  --sprout-sun: #fff3bd;
+  --estate-art: var(--sprout-hills),
+    radial-gradient(circle at 62% 38%, var(--sprout-sun) 13%, transparent 13.6%),
+    radial-gradient(ellipse 17% 4% at 24% 38%, #fff9 97%, transparent),
+    radial-gradient(ellipse 12% 3% at 80% 52%, #fff8 97%, transparent),
+    var(--sprout-sky);
+  --portrait-art: url('./companion.svg') 78% center / auto 76% no-repeat,
+    radial-gradient(circle at 58% 26%, #fffa 1%, transparent 1.4%),
+    radial-gradient(circle at 92% 38%, #fffa 1.5%, transparent 1.9%),
+    var(--sprout-hills), var(--sprout-sky);
+  --desk-art: url('./companion.svg');
+}
+[data-manor=night] {
+  --sprout-sky: linear-gradient(165deg, #263256, #425885 52%, #b598a4);
+  --sprout-sun: #fff4de;
+  --sprout-hills: radial-gradient(ellipse 92% 58% at 95% 120%, #244052 99%, transparent 100%),
+    radial-gradient(ellipse 94% 65% at 8% 117%, #396477 99%, transparent 100%);
+}
+.manor-estate {
+  flex: none;
+  width: 100%;
+  aspect-ratio: 1.35;
+  margin-top: auto;
+  background: var(--estate-art);
+  mask-image: linear-gradient(transparent, black 26%);
+}
+.manor-portrait {
+  position: absolute;
+  inset: 0 0 0 auto;
+  aspect-ratio: 2.19;
+  max-width: 64%;
+  background: var(--portrait-art);
+  mask-image: linear-gradient(90deg, transparent, black 50%);
+}
+[data-manor] .luna-chat-panel .luna-ruby-dot {
+  width: 40px;
+  height: 40px;
+  background: var(--desk-art) center / 78% auto no-repeat var(--manor-paper);
+  border: 1px solid var(--manor-gold);
+  border-radius: 50%;
+}
+[data-manor] .luna-bubble.is-invitation::after {
+  content: '';
+  position: absolute;
+  bottom: 7px;
+  right: 10px;
+  width: 34px;
+  aspect-ratio: 1;
+  background: var(--desk-art) center / contain no-repeat;
+  pointer-events: none;
+}
+
+/* The head stays anchored while the aerial flexes and the wrist waves. */
+@media (prefers-reduced-motion: no-preference) {
+  .sprout .sprout-stem {
+    transform-origin: 155px 65px;
+    animation: sprout-sway 4.2s ease-in-out infinite;
+  }
+  .mood-idle .sprout-wave, .mood-blush .sprout-wave {
+    transform-origin: 260px 262px;
+    animation: sprout-hello 6.4s ease-in-out infinite;
+  }
+  .sprout .sprout-light { animation: sprout-pulse 3.2s ease-in-out infinite; }
+}
+@keyframes sprout-sway {
+  0%, 100% { transform: rotate(-4deg); }
+  50% { transform: rotate(6deg); }
+}
+@keyframes sprout-hello {
+  0%, 45%, 70%, 100% { transform: rotate(0); }
+  50%, 60% { transform: rotate(14deg); }
+  55%, 65% { transform: rotate(-5deg); }
+}
+@keyframes sprout-pulse {
+  50% { opacity: .38; }
+}

@@ -1,0 +1,12 @@
+{
+  "display_name": "樱小路露娜状态同步桥 · 示例",
+  "description": "只读查询公开 ConversationService 对话运行态，并将摘要推送给本机运行的 露娜桌宠（Luna Companion）。",
+  "command": "node",
+  "args": [
+    "bridge.mjs"
+  ],
+  "env": {
+    "LUNA_POLL_MS": "3000"
+  },
+  "restart_policy": "on-failure"
+}

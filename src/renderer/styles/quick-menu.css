@@ -1,0 +1,269 @@
+/* SPDX-License-Identifier: MPL-2.0 */
+.luna-quick-menu, .luna-usage-popup {
+  --level: var(--manor-menu);
+  position: fixed;
+  z-index: 90;
+  width: 286px;
+  overflow: auto;
+  padding: 11px 14px;
+  border: 1px solid var(--manor-gold);
+  border-radius: 15px;
+  pointer-events: auto;
+  color: var(--manor-ink);
+  background:
+    radial-gradient(ellipse at 7% 0%, color-mix(in srgb,var(--manor-blush) 38%,transparent),transparent 62%),
+    color-mix(in srgb,var(--manor-paper) calc(var(--level) * 100%), transparent);
+  box-shadow: inset 0 0 0 3px #fff1, inset 0 0 0 4px var(--manor-line), 0 4px 13px #23071d40;
+  backdrop-filter: blur(var(--manor-blur));
+  font-size: 13px;
+}
+[data-brighten=true] :is(.luna-quick-menu,.luna-usage-popup):hover { --level: max(.95,var(--manor-menu)); }
+:is(.luna-quick-menu,.luna-usage-popup) :is(header,footer,button) {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+:is(.luna-quick-menu,.luna-usage-popup) header { padding-left: 6px; margin-bottom: 6px; }
+:is(.luna-quick-menu,.luna-usage-popup) header strong {
+  font: 700 17px var(--manor-serif);
+  color: var(--manor-accent);
+  letter-spacing: .12em;
+}
+:is(.luna-quick-menu,.luna-usage-popup) header i {
+  height: 1px;
+  flex: 1;
+  margin-left: 5px;
+  background: linear-gradient(90deg,var(--manor-gold),transparent);
+}
+:is(.luna-quick-menu,.luna-usage-popup) header i::before {
+  content: '';
+  display: block;
+  width: 6px;
+  height: 6px;
+  background: var(--manor-paper);
+  border: 1px solid var(--manor-gold);
+  transform: translateY(-2.5px) rotate(45deg);
+}
+:is(.luna-quick-menu,.luna-usage-popup) svg { color: var(--manor-gold); stroke-width: 1.6; flex: none; }
+:is(.luna-quick-menu,.luna-usage-popup) button {
+  appearance: none;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  padding: 6px;
+  color: inherit;
+  background: none;
+  font: inherit;
+  white-space: nowrap;
+}
+.luna-quick-menu button svg { width: 17px; height: 17px; }
+.luna-quick-menu .luna-quick-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3px 2px;
+}
+.luna-quick-grid button { min-height: 35px; }
+.luna-quick-menu .luna-quick-switches { margin-top: 5px; gap: 6px; }
+.luna-quick-switches button {
+  justify-content: space-between;
+  min-height: 30px;
+  padding-block: 3px;
+  border-color: var(--manor-line);
+}
+.luna-quick-switches span {
+  font-size: 12px;
+  border-radius: 8px;
+  padding: 1px 7px;
+  background: var(--manor-line);
+}
+.luna-quick-switches [aria-checked=true] span {
+  background: var(--manor-wine);
+  color: #fff7e6;
+}
+.luna-usage-shell {
+  position: fixed;
+  z-index: 90;
+  padding-top: 68px;
+  overflow: visible;
+  pointer-events: none;
+}
+.luna-usage-shell .luna-usage-popup {
+  position: relative;
+  overflow: visible;
+  width: 320px;
+  padding-bottom: 14px;
+}
+.luna-ledger-peek {
+  --ledger-amp: 1.1deg;
+  --ledger-tilt: 0deg;
+  --ledger-dur: 4.6s;
+  position: absolute;
+  left: 50%;
+  top: -57.375px;
+  width: 136px;
+  height: 68px;
+  transform: translateX(-50%);
+  transform-origin: 50% 84.375%;
+  pointer-events: none;
+  user-select: none;
+  z-index: 2;
+  animation: luna-ledger-sway var(--ledger-dur) ease-in-out infinite;
+}
+.luna-ledger-peek[data-mood="happy"] {
+  --ledger-amp: 2.0deg;
+  --ledger-dur: 3.2s;
+}
+.luna-ledger-peek[data-mood="tense"] {
+  --ledger-amp: 1.6deg;
+  --ledger-dur: 2.1s;
+}
+.luna-ledger-peek[data-mood="puzzled"] {
+  --ledger-amp: 1.2deg;
+  --ledger-tilt: -2.4deg;
+  --ledger-dur: 5.0s;
+}
+@keyframes luna-ledger-sway {
+  0%, 100% { transform: translateX(-50%) rotate(var(--ledger-tilt)); }
+  25% { transform: translateX(-50%) rotate(calc(var(--ledger-tilt) - var(--ledger-amp))); }
+  75% { transform: translateX(-50%) rotate(calc(var(--ledger-tilt) + var(--ledger-amp))); }
+}
+.luna-usage-pin[aria-pressed="true"] {
+  color: var(--manor-wine);
+  border-color: var(--manor-gold);
+}
+.luna-usage-footer {
+  margin-top: 8px;
+  padding-top: 6px;
+  border-top: 1px solid var(--manor-line);
+  justify-content: flex-end;
+}
+.luna-usage-footer button {
+  font-size: 12px;
+  color: var(--manor-muted);
+}
+.luna-quick-menu header {
+  cursor: grab;
+  user-select: none;
+  touch-action: none;
+}
+.luna-quick-menu header:active {
+  cursor: grabbing;
+}
+.luna-usage-popup { width: 320px; padding-bottom: 16px; }
+.luna-usage-popup button:hover { color: var(--manor-accent); border-color: var(--manor-line); }
+.luna-usage-popup button:hover svg { color: currentColor; }
+.luna-quick-usage { font-variant-numeric: tabular-nums; padding: 0 5px; }
+.luna-quick-usage div {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  border-bottom: 1px solid var(--manor-line);
+  padding-block: 6px;
+}
+.luna-quick-usage strong {
+  max-width: 70%;
+  text-align: right;
+  color: var(--manor-accent);
+  overflow-wrap: anywhere;
+}
+.luna-quick-usage div:first-child { color: var(--manor-muted); font-size: 12px; }
+.luna-quick-usage p { margin: 7px 0 0; overflow-wrap: anywhere; }
+.luna-quick-usage p:last-child { color: var(--manor-muted); font-size: 12px; }
+.luna-quick-menu .luna-quick-poses {
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid var(--manor-line);
+  padding-top: 7px;
+  margin-top: 6px;
+}
+.luna-quick-menu .luna-quick-poses button { justify-content: center; flex: 1; }
+.luna-quick-menu .luna-quick-asahi {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  border-bottom: 1px solid var(--manor-line);
+  padding: 6px 0 7px;
+  margin-bottom: 6px;
+}
+.luna-quick-menu .luna-quick-asahi span {
+  font-size: 12px;
+  color: var(--manor-muted);
+  padding: 0 4px 0 2px;
+  white-space: nowrap;
+}
+.luna-quick-menu .luna-quick-asahi button {
+  justify-content: center;
+  flex: 1;
+  padding: 5px 4px;
+  font-size: 12px;
+}
+.luna-quick-menu .luna-unread-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--manor-wine);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--manor-gold) 45%, transparent);
+  margin-left: auto;
+  flex: none;
+}
+.luna-quick-switches button:nth-child(3) {
+  grid-column: 1 / -1;
+}
+.luna-quick-menu footer {
+  border-top: 1px solid var(--manor-line);
+  padding-top: 6px;
+  margin-top: 6px;
+  color: var(--manor-muted);
+  justify-content: space-between;
+}
+.luna-quick-menu button[aria-pressed=true],
+.luna-quick-menu button:not(:disabled):hover {
+  border-color: var(--manor-gold);
+  color: #fff7e6;
+  background: linear-gradient(124deg,#ffffff14,transparent),var(--manor-wine);
+  box-shadow: inset 0 0 0 2px var(--manor-wine), inset 0 0 0 3px #f5ca9359;
+}
+.luna-quick-menu button:hover:not(:disabled) svg,
+.luna-quick-menu button[aria-pressed=true] svg { color: #ffe1b1; }
+.luna-quick-menu button:disabled { opacity: .45; }
+.luna-quick-menu .luna-quick-grid button svg:last-child:not(:first-child) {
+  margin-left: auto;
+  width: 12px;
+}
+.luna-quick-menu .luna-quick-trio {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 5px 3px;
+}
+.luna-quick-menu .luna-quick-trio button {
+  justify-content: center;
+  flex-direction: column;
+  gap: 2px;
+  padding: 6px 1px;
+  min-height: 32px;
+  white-space: normal;
+  border-color: var(--manor-line);
+}
+.luna-quick-menu .luna-quick-trio button[data-action^="reaction:"] {
+  font-size: 12px;
+  min-height: 48px;
+}
+.luna-quick-menu button small {
+  color: var(--manor-accent);
+  font: bold 12px var(--manor-serif);
+  letter-spacing: .1em;
+}
+.luna-quick-menu button:hover small { color: inherit; }
+.luna-quick-menu .luna-quick-trio + .luna-quick-trio,
+.luna-quick-menu .luna-quick-caption {
+  margin-top: 9px;
+  border-top: 1px solid var(--manor-line);
+  padding-top: 9px;
+}
+.luna-quick-menu .luna-quick-caption, .luna-quick-menu p {
+  margin-bottom: 8px;
+  color: var(--manor-muted);
+}
+.luna-quick-menu .luna-focus { flex-direction: column; padding-block: 12px; gap: 10px; }
+.luna-quick-menu .luna-focus-actions { margin: 0; }
+.luna-quick-menu .luna-focus-actions button { border-color: var(--manor-gold); padding-inline: 12px; }
+.luna-quick-menu .luna-focus-time { font-size: 20px; }

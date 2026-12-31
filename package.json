@@ -1,0 +1,32 @@
+{
+  "name": "luna-companion-example",
+  "version": "1.0.0-beta.1",
+  "type": "module",
+  "private": true,
+  "license": "MPL-2.0",
+  "author": "gyihao",
+  "description": "Luna Companion · 桌宠开发示例",
+  "main": "dist/main/index.cjs",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/api-meter.mjs tests/away-watcher.mjs tests/desktop-quiet.mjs tests/entertainment.mjs tests/focus-controls.mjs tests/focus-timer.mjs tests/quiet-windows.mjs tests/remark-log.mjs tests/return-motion.mjs tests/tea-clock.mjs",
+    "build": "node scripts/build.mjs",
+    "start": "electron ."
+  },
+  "dependencies": {
+    "@google/genai": "^3.8.0",
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^4.4.1",
+    "electron": "45.8.3",
+    "esbuild": "^0.25.2",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  }
+}
