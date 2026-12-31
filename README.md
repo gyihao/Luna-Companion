@@ -57,3 +57,7 @@
 这是以 Navel《近月少女的礼仪》为题材的免费、非商业同人作品，未经官方背书。原作 © Omegavision, Inc.
 
 首发提供简体中文 Windows x64 便携版。日语和英语版本计划后续分别制作。
+
+## 特别感谢
+
+感谢 Navel 让我们遇见露娜和朝日。也感谢 hagemi-pet-agy、Luna-Desktop、dsh-pet、DeepSeek Harness 和养大肥鱼社区，为桌宠的日常互动、记忆和手账带来灵感。[完整致谢](CREDITS.md#特别感谢)
