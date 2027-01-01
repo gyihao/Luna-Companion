@@ -1,52 +1,92 @@
-# 露娜桌宠 · Luna Companion
+![露娜桌宠 · Luna Companion，月下的露娜和毛绒小朝日](images/hero-zh.jpg)
 
-![月下的露娜和毛绒小朝日](images/hero-zh.jpg)
+让《近月少女的礼仪》里的樱小路露娜住到你的桌面上。你赶稿时，她可以在一旁翻书。接上喜欢的 AI 模型，昨天没聊完的事，今天还能接着聊。说不定到了晚上，她会在手账里写下另一番心思。
 
-让樱小路露娜在桌面上陪你写作业、赶稿，或者歇一会儿。她会端起红茶，翻开手账，有时还会伸手摸摸从身边飞过的毛绒小朝日。
+[![下载 Windows 64 位便携版 ZIP](images/download-win.png)](https://github.com/gyihao/Luna-Companion/releases/download/v1.0.0-beta.1/Luna-Companion-v1.0.0-beta.1-win-x64.zip)
 
-**Windows x64 · 简体中文 · 免费便携版 · v1.0.0-beta.1**
+**免费 · 简体中文 · v1.0.0-beta.1 公开测试版**　[第一次使用](HELP.md) · [连接 AI](HELP.md#连接聊天模型) · [更新旧版](HELP.md#更新与迁移)
 
-[下载 Windows x64 便携版](https://github.com/gyihao/Luna-Companion/releases/download/v1.0.0-beta.1/Luna-Companion-v1.0.0-beta.1-win-x64.zip)　·　[SHA-256 校验清单](https://github.com/gyihao/Luna-Companion/releases/download/v1.0.0-beta.1/SHA256SUMS.txt)　·　[使用教程](HELP.md)　·　[旧版更新与备份](HELP.md#更新与迁移)
+只下载这一个 ZIP，右键选「全部解压」，打开新文件夹，双击 `Luna.exe`。无需注册，也不用先配模型。
 
-本软件使用 FFmpeg（LGPL-2.1-or-later）。[同版本的 FFmpeg 与 Opus 源码、补丁和构建说明](https://github.com/gyihao/Luna-Companion/releases/download/v1.0.0-beta.1/FFmpeg-Opus-Electron-45.8.3-win-x64-source.zip)另附，运行桌宠无需解压源码。
+## 藏在裙摆里的月亮
 
-## 第一次见面
+朝日说，明天要给露娜一个惊喜。过了一晚，他还没开口解释，大小姐倒先来讨这笔账了。
 
-1. 在[本次发布页](https://github.com/gyihao/Luna-Companion/releases/tag/v1.0.0-beta.1)展开 **Assets**，选择 `Luna-Companion-v1.0.0-beta.1-win-x64.zip`，里面有露娜和小朝日的正式立绘。GitHub 自动生成的 **Source code** 供开发使用，运行时使用示例资源。
-2. [核对校验值](HELP.md#下载与校验)，把整个压缩包解压到有写入权限的文件夹，双击 `Luna.exe`。
-3. 保留默认的「离线陪伴」即可。无需注册、购买 API 或安装开发工具。右键露娜，选「神情与互动」里的「红茶小歇」，先一起喝杯茶吧。
+![第一天约好给露娜一个惊喜，第二天她还记得朝日的约定](images/luna-memory.jpg)
 
-## 今天想怎么陪伴？
+原来，朝日把一弯月亮绣在了裙摆内侧。可惜穿起来，旁人就看不见了。
 
-| 想做的事 | 试试这里 |
-| --- | --- |
-| 给露娜留个座位 | 右键切换站姿、坐姿或交叠腿。全身模式还能选择书桌等家具 |
-| 逗逗小朝日 | 右键把「小朝日」设为「智能」。等它飞来时，轻轻揪起再松手 |
-| 一起专注 | 在「时间与日程」开启番茄钟或轻量日程。需要安静时，右键选「安静陪伴」 |
-| 听歌、看视频 | 右键选「娱乐陪伴」手动开始。也可以在偏好设置里按需开启识别 |
-| 说说话，留点回忆 | 双击露娜打开聊天。离线时使用预写台词。接入自选模型后，可分别决定哪些事留在本机、哪些能用于聊天或手账 |
+![露娜挑发反问这条裙子是为谁做的，听完朝日的回答，又笑了起来](images/luna-chat.webp)
 
-![陪伴总览与日常动作](images/companion.jpg)
+到了晚上，翻开露娜的手账，才知道她还惦记着另一件事。
 
-![工作时的露娜与小朝日](images/work.jpg)
+![露娜伏案写下对朝日熬夜的牵挂，朝日在页边答应下次再绣一颗星星](images/luna-journal.jpg)
 
-![手账的昼夜主题](images/journal.jpg)
+这是用桌宠实际界面和动作演出的**示例故事**。台词和日记为剧情示例，实际回答随模型而变。
 
-**软件免费，第三方模型可能收费。** 新装默认离线。如果希望手动聊天也受每日预算限制，请在「用量与预算」勾选「达到上限时也暂停手动 API 聊天」并保存。详见[费用和预算](PRIVACY.md#费用和预算)。
+双击露娜就能聊天。想和她聊起昨天的事，可以[接入自己的模型](HELP.md#连接聊天模型)，再决定哪些经历允许保存、用来聊天或写进手账。你可以更正一条记录，或让她忘记那件事，也可以为喜欢的篇章写批注、做珍藏。[了解共同记忆与手账](HELP.md#共同记忆与手账)
 
-便携目录会保存你的个人资料，请勿把用过的文件夹分享给别人。可在[隐私说明](PRIVACY.md)查看哪些资料留在电脑上、哪些会发给模型。
+## 大小姐的脾气
 
-欢迎分享[版本发布页](https://github.com/gyihao/Luna-Companion/releases/tag/v1.0.0-beta.1)。含正式美术的整包暂不授权第三方转载或销售。详见[使用与分享](CREDITS.md#使用与分享)及程序目录的 `LUNA_TERMS.txt`。
+她会叫你「朝日」，也可以换成你喜欢的称呼。你更喜欢她犀利一点，还是温柔一点？在「露娜与朝日」里选一选。
 
-## 帮助与反馈
+![露娜对话时的四种神情，得意、轻嗔、微恼与莞尔](images/luna-expressions.jpg)
 
-[使用教程与常见问题](HELP.md) · [更新记录](CHANGELOG.md) · [问题反馈与安全报告](SECURITY.md) · [原作、制作与致谢](CREDITS.md)
+如果你想知道她生起气来是什么样子，试着连续戳几下脸颊。记得等一等，看她会不会偷偷望回来。
+
+![戳脸后露娜抱臂赌气，揉揉头，她又露出了笑容](images/luna-reconcile.webp)
+
+## 还有一只毛绒小朝日
+
+等它飞到身旁，按住鼠标左键抓住它。轻轻放下，或者甩一下再松手，看看它会弹到哪里去。
+
+![小朝日被抛到桌面另一端，反弹、晕眩，再绕着弧线飞回来](images/asahi-toss.webp)
+
+小朝日偶尔还会来帮忙。工作中的一项小任务顺利结束时，露娜有时会停下笔，腾出一只手来。
+
+![露娜轻轻摸了摸小朝日，随后继续执笔](images/asahi-pat.webp)
+
+## 各自忙碌，也能一起度过一天
+
+你在读书，她也可以找把椅子坐下。赶稿时开一轮番茄钟，休息时右键选择「娱乐陪伴」，一起听歌、看视频。还有游戏陪伴和轻量日程可选。
+
+![晨间阅读、伏案专注、戴猫耳耳机听歌、夜间一起看视频](images/luna-day.jpg)
+
+想听她偶尔主动搭话，或只想安静地各忙各的，都可以调整。在自主模式下，你还可以让 AI 参与选择。她会读一会儿书，或是邀你聊聊天，也可能决定先不打扰你。
+
+## 用 Codex 或 Antigravity 时
+
+打开工作联动，露娜会翻开本子。如果工具还派出了子代理，每个活跃的子代理都会对应一只小朝日。最多同时显示三只，超出的数量写在纸签上。等工作结束，她也会收起本子。
+
+![模拟任务从开始到结束，小朝日随活跃子代理数加入和离开，左侧为演示标注](images/luna-work.webp)
+
+左侧进度卡是演示标注，任务为模拟数据。小朝日展示工作状态，不会替你执行任务。只看状态无需配置聊天模型，Antigravity 需另装随包插件。[设置工作联动](HELP.md#工作联动)
+
+## 樱花庭院，还是月下洋馆？
+
+两套主题可以随昼夜切换。露娜挡住了手边的窗口？拖着她换个位置，或者切到近景，给桌面多留一点空间。
+
+![樱花庭院与月下洋馆两种界面，展示陪伴节奏设置](images/luna-themes.jpg)
+
+**默认离线，软件免费。** 拖动、摸头、逗小朝日和本地计时都不需要模型。离线聊天使用预写台词。桌宠不附带大模型或额度，第三方服务可能收费。开启后台 AI 后，即使你没有发消息，也可能产生请求。
+
+桌宠不会自动截屏。感知哪些信息、记住哪些经历、允许发给模型的内容可以分别设置。用过的便携文件夹里有个人资料，请勿整包分享。[隐私与费用](PRIVACY.md) · [设置预算与手动聊天保护](PRIVACY.md#费用和预算)
+
+## 下载与帮助
+
+[下载 Windows 64 位程序包](https://github.com/gyihao/Luna-Companion/releases/download/v1.0.0-beta.1/Luna-Companion-v1.0.0-beta.1-win-x64.zip) · [使用教程与常见问题](HELP.md) · [版本发布页](https://github.com/gyihao/Luna-Companion/releases/tag/v1.0.0-beta.1) · [问题反馈](SECURITY.md)
+
+只需完整解压程序包，双击 `Luna.exe`。校验可选，有需要再下载[校验清单](https://github.com/gyihao/Luna-Companion/releases/download/v1.0.0-beta.1/SHA256SUMS.txt)。本版未签名，遇到安全警告请暂停，保留系统保护。首轮优先验证 Windows 11，Windows 10 尚未实机验证。
 
 ## 源码与美术
 
 [本版源码](https://github.com/gyihao/Luna-Companion/tree/v1.0.0-beta.1)包含程序、测试、工具和原创机器人示例头像。想自己做一只桌宠，可以从[构建指南](BUILDING.md)开始。欢迎按[贡献指南](CONTRIBUTING.md)提交改进。
 
 项目自有代码和公开示例资源按 [MPL-2.0](LICENSE) 开源，可按许可修改、再分发及商用。发布程序时须向接收者提供对应的 MPL 源码及获取方式，包括对受许可文件的修改。正式立绘、场景、专用图标和本页展示图另见[美术使用说明](ASSETS.md)。
+
+欢迎分享发布页。含正式美术的整包暂不授权第三方转载或销售。[使用与分享](CREDITS.md#使用与分享) · [更新记录](CHANGELOG.md)
+
+本软件使用 FFmpeg（LGPL-2.1-or-later）。[对应的 FFmpeg 与 Opus 源码、补丁和构建说明](https://github.com/gyihao/Luna-Companion/releases/download/v1.0.0-beta.1/FFmpeg-Opus-Electron-45.8.3-win-x64-source.zip)供开发者查阅，游玩无需下载。
 
 ## 制作与原作
 

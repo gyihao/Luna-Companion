@@ -20,7 +20,7 @@
 
 **便携成品中的正式美术**包括露娜、毛绒小朝日的立绘与动作图层、表情、服装、家具、插画、装饰和特效图像文件，以及成品专用的矢量立绘、场景外观与两枚正式图标。驱动图像的程序代码按上节说明开放。
 
-**公开仓库中的五幅展示图**用于介绍本作，随仓库一起下载也不适用 MPL-2.0。
+**公开仓库中的展示图、动图与下载按钮**用于介绍本作，随仓库一起下载也不适用 MPL-2.0。
 
 | 仓库文件 | 用途 |
 | --- | --- |
@@ -29,6 +29,17 @@
 | `images/companion.jpg` | 桌面陪伴与动作展示 |
 | `images/work.jpg` | 工作陪伴与小朝日展示 |
 | `images/journal.jpg` | 手账昼夜主题展示 |
+| `images/luna-chat.webp` | AI 对话与神态联动 |
+| `images/asahi-toss.webp` | 毛绒小朝日的抛掷与回飞 |
+| `images/asahi-pat.webp` | 持本工作时的摸头互动 |
+| `images/luna-reconcile.webp` | 赌气与和好 |
+| `images/luna-work.webp` | 工作编队与模拟任务标注 |
+| `images/luna-expressions.jpg` | 对话神情 |
+| `images/luna-memory.jpg` | 跨日回忆示例 |
+| `images/luna-journal.jpg` | 日记与批注示例 |
+| `images/luna-day.jpg` | 日常陪伴 |
+| `images/luna-themes.jpg` | 昼夜主题 |
+| `images/download-win.png` | Windows 便携版下载按钮 |
 
 在制作者有权许可的范围内，含正式美术的便携成品供个人免费使用和备份。暂不授权第三方提取上述美术或展示图另行分发、修改后分发或商用，也不授权转载含这些美术的整包、重新打包分发或商业销售。欢迎分享[原发布页](https://github.com/gyihao/Luna-Companion/releases/tag/v1.0.0-beta.1)。
 
